@@ -1,0 +1,14 @@
+KE Andrews brand guidelines: how to open
+
+1. Extract ALL files from this zip first.
+   Mac: double-click the zip.
+   PC: right-click the zip and choose Extract All.
+   Do not open index.html from inside the zip. The page will not work.
+
+2. Open the extracted folder and double-click index.html. It opens in your web browser.
+
+3. Keep the folder together. index.html needs the assets and downloads folders beside it.
+
+4. Connect to the internet when you open it. The fonts on the page load from Google Fonts.
+
+The Downloads tab has the font installers (Mac and PC) and the logos.
